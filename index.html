@@ -1,23 +1,73 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Smita Powar | Portfolio</title>
+    <!-- Google SEO -->
+    <title>Smita Powar | BCA Student & Aspiring Software Developer</title>
+
+    <meta name="description" content="Welcome to the official personal website of Smita Powar, a BCA student from Karnataka, India. Explore my education, technical skills, software projects, achievements and professional journey.">
+
+    <meta name="keywords" content="Smita Powar, Smita Powar Portfolio, Smita Powar BCA, Software Developer, Web Developer, Python Developer, Data Analytics, Personal Website">
+
+    <meta name="author" content="Smita Powar">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <meta name="theme-color" content="#080d24">
+
+    <!-- Website URL -->
+    <link rel="canonical" href="https://its-smita03.github.io/smita-s-Portfolio-Website/">
+
+    <!-- Social Media Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Smita Powar | Personal Website">
+    <meta property="og:description" content="Explore Smita Powar's education, skills, projects and professional journey.">
+    <meta property="og:url" content="https://its-smita03.github.io/smita-s-Portfolio-Website/">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Smita Powar | Personal Website">
+    <meta name="twitter:description" content="BCA Student | Aspiring Software Developer">
+
+    <!-- Google Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Smita Powar",
+        "url": "https://its-smita03.github.io/smita-s-Portfolio-Website/",
+        "jobTitle": "BCA Student and Aspiring Software Developer",
+        "email": "mailto:smitapowar678@gmail.com",
+        "sameAs": [
+            "https://github.com/its-smita03",
+            "https://linkedin.com/in/smitaapowar350"
+        ],
+        "knowsAbout": [
+            "Python",
+            "C Programming",
+            "HTML",
+            "CSS",
+            "DBMS",
+            "R Programming",
+            "Data Analytics"
+        ]
+    }
+    </script>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- Animated background -->
 <div class="stars"></div>
+<div class="gradient-bg"></div>
 
 <!-- NAVBAR -->
 <header>
     <nav>
-        <h2>Smita<span>.</span></h2>
+        <a href="#home" class="logo">Smita<span>.</span></a>
 
         <div class="links">
             <a href="#home">Home</a>
@@ -28,36 +78,53 @@
             <a href="#contact">Contact</a>
         </div>
 
-        <button id="theme">☀️</button>
+        <button id="theme" aria-label="Toggle theme">☀️</button>
     </nav>
 </header>
 
+<main>
 
 <!-- HOME -->
 <section id="home" class="hero">
 
-    <div class="hero-text">
+    <div class="hero-text reveal">
 
-        <p class="hello">WELCOME TO MY PORTFOLIO</p>
+        <p class="hello">✦ WELCOME TO MY PERSONAL WEBSITE</p>
 
-        <h1>Hi, I'm <span>Smita Powar</span></h1>
+        <p class="availability">
+            <span class="status-dot"></span>
+            Exploring Opportunities & Learning
+        </p>
+
+        <h1>
+            Hello, I'm<br>
+            <span>Smita Powar</span>
+        </h1>
 
         <h2>
-            <span id="typing"></span>
+            I'm a <span id="typing"></span>
         </h2>
 
         <p class="intro">
-            A BCA student passionate about Web Development,
-            UI/UX Design and creative technology.
+            A passionate BCA student interested in technology,
+            programming and data analytics. I love learning new
+            skills and building meaningful digital projects.
         </p>
 
         <div class="buttons">
-            <a href="#projects" class="btn">🚀 View My Projects</a>
-            <a href="#contact" class="btn second">Contact Me</a>
+            <a href="#projects" class="btn">Explore My Work ↗</a>
+            <a href="#contact" class="btn second">Let's Connect</a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/its-smita03"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+            <a href="https://linkedin.com/in/smitaapowar350"
+               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
 
     </div>
-
 
     <div class="profile-area">
 
@@ -65,7 +132,8 @@
         <div class="orbit orbit2"></div>
 
         <div class="profile">
-            <img src="IMG_20260511_174621.jpg" alt="Smita Powar">
+            <div class="profile-initials">SP</div>
+            <span class="profile-star">✦</span>
         </div>
 
         <div class="floating-icon icon1">💻</div>
@@ -80,43 +148,55 @@
 <!-- ABOUT -->
 <section id="about">
 
+    <div class="section-label">GET TO KNOW ME</div>
+
     <h2 class="title">About <span>Me</span></h2>
 
     <div class="about-box reveal">
 
-        <div>
+        <div class="about-content">
+
             <h3>👩‍💻 Who Am I?</h3>
 
             <p>
-                I am Smita Powar, a BCA student interested in
-                Web Development, UI/UX Design and Technology.
+                I'm Smita Powar, a Bachelor of Computer Applications
+                (BCA) student at VSM's BBA & BCA Degree College,
+                Nipani, affiliated with Rani Channamma University,
+                Belagavi, Karnataka.
             </p>
 
             <p>
-                I enjoy learning new programming skills and
-                creating creative, useful and user-friendly
-                digital experiences.
+                I am interested in software development, web
+                technologies and data analytics. I enjoy exploring
+                new technologies, developing projects and improving
+                my technical knowledge.
             </p>
+
+            <p>
+                My goal is to build a career in the IT industry
+                and become a skilled technology professional.
+            </p>
+
         </div>
 
         <div class="about-stats">
 
-            <div>
+            <div class="stat">
                 <b>🎓</b>
                 <strong>BCA</strong>
-                <small>Student</small>
+                <small>3rd Year Student</small>
             </div>
 
-            <div>
+            <div class="stat">
                 <b>💻</b>
-                <strong>6+</strong>
-                <small>Skills</small>
+                <strong>7+</strong>
+                <small>Technical Skills</small>
             </div>
 
-            <div>
+            <div class="stat">
                 <b>🚀</b>
-                <strong>3+</strong>
-                <small>Projects</small>
+                <strong>Projects</strong>
+                <small>Learning by Building</small>
             </div>
 
         </div>
@@ -129,56 +209,57 @@
 <!-- SKILLS -->
 <section id="skills">
 
+    <div class="section-label">WHAT I KNOW</div>
+
     <h2 class="title">My <span>Skills</span></h2>
+
+    <p class="section-desc">
+        Technologies and tools I have learned during my academic
+        journey and project development.
+    </p>
 
     <div class="cards">
 
         <div class="card reveal">
             <div class="skill-icon">🌐</div>
             <h3>HTML</h3>
-            <p>Building structured and semantic web pages.</p>
-            <div class="bar"><i style="width:90%"></i></div>
-            <small>90%</small>
+            <p>Creating structured web pages and website layouts.</p>
         </div>
 
         <div class="card reveal">
             <div class="skill-icon">🎨</div>
             <h3>CSS</h3>
-            <p>Creating modern and responsive designs.</p>
-            <div class="bar"><i style="width:85%"></i></div>
-            <small>85%</small>
-        </div>
-
-        <div class="card reveal">
-            <div class="skill-icon">⚡</div>
-            <h3>JavaScript</h3>
-            <p>Adding interaction and dynamic features.</p>
-            <div class="bar"><i style="width:75%"></i></div>
-            <small>75%</small>
-        </div>
-
-        <div class="card reveal">
-            <div class="skill-icon">🐘</div>
-            <h3>PHP</h3>
-            <p>Developing dynamic web applications.</p>
-            <div class="bar"><i style="width:65%"></i></div>
-            <small>65%</small>
+            <p>Styling web pages and creating responsive designs.</p>
         </div>
 
         <div class="card reveal">
             <div class="skill-icon">🐍</div>
             <h3>Python</h3>
-            <p>Programming and application development.</p>
-            <div class="bar"><i style="width:75%"></i></div>
-            <small>75%</small>
+            <p>Programming fundamentals and application development.</p>
+        </div>
+
+        <div class="card reveal">
+            <div class="skill-icon">⚙️</div>
+            <h3>C Programming</h3>
+            <p>Understanding programming logic and fundamentals.</p>
+        </div>
+
+        <div class="card reveal">
+            <div class="skill-icon">🗄️</div>
+            <h3>DBMS & SQL</h3>
+            <p>Database concepts and SQL queries.</p>
         </div>
 
         <div class="card reveal">
             <div class="skill-icon">📊</div>
             <h3>R Programming</h3>
-            <p>Data analysis and visualization.</p>
-            <div class="bar"><i style="width:65%"></i></div>
-            <small>65%</small>
+            <p>Data analysis and basic data visualization.</p>
+        </div>
+
+        <div class="card reveal">
+            <div class="skill-icon">💻</div>
+            <h3>VS Code</h3>
+            <p>Writing and managing programming projects.</p>
         </div>
 
     </div>
@@ -189,49 +270,98 @@
 <!-- PROJECTS -->
 <section id="projects">
 
-    <h2 class="title">My <span>Projects</span></h2>
+    <div class="section-label">MY WORK</div>
+
+    <h2 class="title">Featured <span>Projects</span></h2>
+
+    <p class="section-desc">
+        A collection of my academic and personal development projects.
+    </p>
 
     <div class="cards">
 
         <div class="project-card reveal">
+
             <div class="project-number">01</div>
-            <h3>💼 Personal Portfolio</h3>
+
+            <div class="project-icon">🤖</div>
+
+            <h3>AI Smart Study Assistant</h3>
+
             <p>
-                A modern personal portfolio website to showcase
-                my skills, education and projects.
+                An AI-powered study platform designed to help
+                students summarize study materials, generate
+                important questions, practice quizzes and
+                organize their learning.
             </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>MySQL</span>
+                <span>AI</span>
+            </div>
+
+            <span class="project-status">Academic Project</span>
+
+        </div>
+
+
+        <div class="project-card reveal">
+
+            <div class="project-number">02</div>
+
+            <div class="project-icon">📊</div>
+
+            <h3>Sales Data Analytics</h3>
+
+            <p>
+                A data analytics project involving sales data
+                cleaning, exploratory data analysis, visualization
+                and business insights.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Power BI</span>
+                <span>Analytics</span>
+            </div>
+
+            <a class="project-link"
+               href="https://github.com/its-smita03/Sales-Data-Analytics-Project"
+               target="_blank" rel="noopener noreferrer">
+                View on GitHub ↗
+            </a>
+
+        </div>
+
+
+        <div class="project-card reveal">
+
+            <div class="project-number">03</div>
+
+            <div class="project-icon">💬</div>
+
+            <h3>AI Chatbot</h3>
+
+            <p>
+                An interactive chatbot project created to explore
+                conversational interfaces and web development.
+            </p>
+
             <div class="tags">
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
             </div>
-        </div>
 
-        <div class="project-card reveal">
-            <div class="project-number">02</div>
-            <h3>🎮 Hangman Game</h3>
-            <p>
-                An interactive Hangman game developed using
-                Python programming.
-            </p>
-            <div class="tags">
-                <span>Python</span>
-                <span>Game</span>
-            </div>
-        </div>
+            <a class="project-link"
+               href="https://github.com/its-smita03/AI-Chatbot"
+               target="_blank" rel="noopener noreferrer">
+                View on GitHub ↗
+            </a>
 
-        <div class="project-card reveal">
-            <div class="project-number">03</div>
-            <h3>📚 BCA Study Hub</h3>
-            <p>
-                A useful study platform containing notes,
-                programs and question papers.
-            </p>
-            <div class="tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JS</span>
-            </div>
         </div>
 
     </div>
@@ -242,21 +372,69 @@
 <!-- EDUCATION -->
 <section id="education">
 
+    <div class="section-label">MY ACADEMIC JOURNEY</div>
+
     <h2 class="title">My <span>Education</span></h2>
 
     <div class="timeline">
 
         <div class="timeline-item reveal">
+
             <div class="dot"></div>
 
             <div class="timeline-content">
-                <span>2026</span>
-                <h3>🎓 Bachelor of Computer Applications</h3>
+                <span>2024 – 2027</span>
+
+                <h3>🎓 Bachelor of Computer Applications (BCA)</h3>
+
+                <h4>VSM's BBA & BCA Degree College, Nipani</h4>
+
                 <p>
-                    Currently pursuing BCA with interest in
-                    Web Development, UI/UX and Technology.
+                    Rani Channamma University, Belagavi.
+                    Currently pursuing 3rd Year, 5th Semester.
                 </p>
+
+                <strong>1st–4th Semester Aggregate: 78%</strong>
             </div>
+
+        </div>
+
+
+        <div class="timeline-item reveal">
+
+            <div class="dot"></div>
+
+            <div class="timeline-content">
+                <span>2022 – 2024</span>
+
+                <h3>📚 Pre-University Education</h3>
+
+                <h4>VSM's G.I. Bagewadi PU College, Nipani</h4>
+
+                <p>Completed Pre-University Education.</p>
+
+                <strong>Percentage: 74.19%</strong>
+            </div>
+
+        </div>
+
+
+        <div class="timeline-item reveal">
+
+            <div class="dot"></div>
+
+            <div class="timeline-content">
+                <span>2022</span>
+
+                <h3>🏫 SSLC</h3>
+
+                <h4>RMSA Highschool, Shippur</h4>
+
+                <p>Completed Secondary School Education.</p>
+
+                <strong>Percentage: 85.44%</strong>
+            </div>
+
         </div>
 
     </div>
@@ -267,43 +445,52 @@
 <!-- CONTACT -->
 <section id="contact">
 
+    <div class="section-label">GET IN TOUCH</div>
+
     <h2 class="title">Let's <span>Connect</span></h2>
 
     <div class="contact-box reveal">
 
-        <h3>Have a project or opportunity?</h3>
+        <div class="contact-icon">✉️</div>
+
+        <h3>Let's create something meaningful!</h3>
 
         <p>
-            Feel free to connect with me.
+            Interested in my work or want to connect
+            professionally? Feel free to reach out.
         </p>
 
-        <p>
-            📧
-            <a href="smitapowar678@gmail.com">
-                your-smitapowar678@gmail.com
+        <a class="btn"
+           href="mailto:smitapowar678@gmail.com">
+            Send Me an Email ↗
+        </a>
+
+        <div class="contact-links">
+
+            <a href="https://github.com/its-smita03"
+               target="_blank" rel="noopener noreferrer">
+                GitHub ↗
             </a>
-        </p>
 
-        <p>
-            🔗
-            <a href="https://github.com/smita350-crypto"
-               target="_blank">
-                github.com/smita350-crypto
+            <a href="https://linkedin.com/in/smitaapowar350"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn ↗
             </a>
-        </p>
+
+        </div>
 
     </div>
 
 </section>
 
+</main>
 
+
+<!-- FOOTER -->
 <footer>
-    <p>© 2026 Smita Powar | Built with 💙</p>
+    <p>© 2026 Smita Powar. All Rights Reserved.</p>
+    <p>Designed & Built with 💙</p>
 </footer>
-
-
-<!-- CHATBOT -->
-<!-- तुझ्या existing chatbot files असतील तर त्यांना आत्ता बदलू नको -->
 
 
 <script src="script.js"></script>
