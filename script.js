@@ -1,110 +1,196 @@
-/* TYPING EFFECT */
 
-const words = [
-    "Web Developer",
-    "UI/UX Designer",
-    "Python Programmer",
-    "Creative Learner"
+// ===================================
+// 1. TYPING ANIMATION
+// ===================================
+
+const typingElement = document.getElementById("typing");
+
+const roles = [
+    "BCA Student",
+    "Aspiring Software Developer",
+    "Technology Enthusiast",
+    "Data Analytics Learner"
 ];
 
-let word = 0;
-let letter = 0;
+let roleIndex = 0;
+let charIndex = 0;
 let deleting = false;
 
-function typingEffect() {
+function typeEffect() {
 
-    const element = document.getElementById("typing");
+    if (!typingElement) return;
 
-    if (!element) return;
+    const currentRole = roles[roleIndex];
 
-    const current = words[word];
-
-    if (!deleting) {
-
-        element.textContent =
-            current.substring(0, letter);
-
-        letter++;
-
-        if (letter > current.length) {
-
-            deleting = true;
-
-            setTimeout(typingEffect, 1200);
-
-            return;
-        }
-
+    if (deleting) {
+        charIndex--;
     } else {
-
-        element.textContent =
-            current.substring(0, letter);
-
-        letter--;
-
-        if (letter < 0) {
-
-            deleting = false;
-            letter = 0;
-
-            word++;
-
-            if (word >= words.length)
-                word = 0;
-        }
+        charIndex++;
     }
 
-    setTimeout(
-        typingEffect,
-        deleting ? 60 : 100
-    );
+    typingElement.textContent = currentRole.substring(0, charIndex);
+
+    let speed = deleting ? 45 : 90;
+
+    if (!deleting && charIndex === currentRole.length) {
+        deleting = true;
+        speed = 1600;
+    }
+
+    if (deleting && charIndex === 0) {
+        deleting = false;
+        roleIndex = (roleIndex + 1) % roles.length;
+        speed = 400;
+    }
+
+    setTimeout(typeEffect, speed);
 }
 
-typingEffect();
+typeEffect();
 
 
-/* MOUSE GLOW */
+// ===================================
+// 2. DARK / LIGHT MODE
+// ===================================
 
-const glow = document.createElement("div");
+const themeButton = document.getElementById("theme");
 
-glow.style.position = "fixed";
-glow.style.width = "250px";
-glow.style.height = "250px";
-glow.style.borderRadius = "50%";
-glow.style.pointerEvents = "none";
-glow.style.background =
-    "radial-gradient(circle,#00c6ff18,transparent 70%)";
-glow.style.transform =
-    "translate(-50%,-50%)";
-glow.style.zIndex = "-1";
+const savedTheme = localStorage.getItem("smita-theme");
 
-document.body.appendChild(glow);
+if (savedTheme === "light") {
+    document.body.classList.add("light-theme");
+}
 
-document.addEventListener("mousemove", function(e) {
+function updateThemeButton() {
 
-    glow.style.left = e.clientX + "px";
-    glow.style.top = e.clientY + "px";
+    if (!themeButton) return;
+
+    themeButton.textContent =
+        document.body.classList.contains("light-theme")
+        ? "🌙"
+        : "☀️";
+}
+
+updateThemeButton();
+
+if (themeButton) {
+
+    themeButton.addEventListener("click", function () {
+
+        document.body.classList.toggle("light-theme");
+
+        const isLight =
+            document.body.classList.contains("light-theme");
+
+        localStorage.setItem(
+            "smita-theme",
+            isLight ? "light" : "dark"
+        );
+
+        updateThemeButton();
+
+    });
+
+}
+
+
+// ===================================
+// 3. SCROLL REVEAL ANIMATION
+// ===================================
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver(
+        function (entries, observer) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("active");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+    revealElements.forEach(function (element) {
+        observer.observe(element);
+    });
+
+} else {
+
+    revealElements.forEach(function (element) {
+        element.classList.add("active");
+    });
+
+}
+
+
+// ===================================
+// 4. SMOOTH NAVIGATION
+// ===================================
+
+const navigationLinks = document.querySelectorAll(
+    '.links a[href^="#"]'
+);
+
+navigationLinks.forEach(function (link) {
+
+    link.addEventListener("click", function (event) {
+
+        const targetId = link.getAttribute("href");
+
+        const target = document.querySelector(targetId);
+
+        if (target) {
+
+            event.preventDefault();
+
+            target.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        }
+
+    });
 
 });
 
 
-/* DARK/LIGHT BUTTON */
+// ===================================
+// 5. CURRENT YEAR IN FOOTER
+// ===================================
 
-const theme = document.getElementById("theme");
+const footerText = document.querySelector("footer p");
 
-if (theme) {
+if (footerText) {
 
-    theme.onclick = function() {
+    footerText.textContent =
+        `© ${new Date().getFullYear()} Smita Powar. All Rights Reserved.`;
 
-        document.body.classList.toggle("light");
-
-        if (
-            document.body.classList.contains("light")
-        ) {
-            theme.textContent = "🌙";
-        } else {
-            theme.textContent = "☀️";
-        }
-
-    };
 }
+
+
+// ===================================
+// 6. CONSOLE MESSAGE
+// ===================================
+
+console.log(
+    "%cWelcome to Smita Powar's Personal Website!",
+    "color: #8b5cf6; font-size: 16px; font-weight: bold;"
+);
+
+console.log(
+    "Thank you for visiting my website."
+);
